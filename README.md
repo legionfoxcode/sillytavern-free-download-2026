@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-1.20.1-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -21,33 +23,34 @@ On Windows the documented route is git clone of the release branch plus Start.ba
 
 ## Screenshots
 
-![SillyTavern chat window with the character list on the right, text completion presets and sampler sliders on the left, and a sample conversation with an AI assistant](screenshots/sillytavern_chat_ui.jpg)
+![SillyTavern chat window with the character list on the right, text completion presets and sampler sliders on the left, and a sample conversation with an AI assistant](screenshots/sillytavern-2026-1.jpg)
 
-![SillyTavern World Info editor showing lorebook entries, primary keywords, insertion position, depth, order and the one-of, required and excluded filter controls](screenshots/sillytavern_world_info.jpg)
+![SillyTavern World Info editor showing lorebook entries, primary keywords, insertion position, depth, order and the one-of, required and excluded filter controls](screenshots/sillytavern-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Character cards:** Characters live as cards holding a name, description, personality, scenario, first message and example dialogues, with an avatar attached. Cards import from PNG or JSON, the editor splits fields into tabs, and a character list with tags, folders and favorite slots keeps a large collection navigable.
-
 - **World Info lorebooks:** Lorebook entries fire on keywords and inject text into the prompt at a chosen position and depth. You set scan depth, recursion behaviour, group scoring and now, since 1.20, filters that match one of, require or exclude specific characters, tags and personas.
-
 - **Prompt control:** The Advanced Formatting panel exposes the context template, instruct template, story string, system prompt, stop sequences and token padding. Presets switch per character or per chat, and everything is visible in one editor instead of hidden behind defaults.
-
 - **Model backends:** Chat Completion sources cover OpenAI, Anthropic, Google Gemini and Vertex, OpenRouter, NanoGPT, Fireworks, DeepSeek, GLM, MiniMax and any OpenAI-compatible endpoint. Text Completion covers KoboldAI, Ollama, llama.cpp, Tabby and more. 1.20 refreshed the model lists for GPT-6 and GPT-6.1, Claude 5.5, Gemini 4 and GLM-5.4, and let extensions register their own providers.
-
 - **Connection Profiles:** A profile bundles a provider, model, endpoint and sampling settings so you can jump between a cloud model and a local one in two clicks. Since 1.20 the selected OpenRouter providers ride along with the profile.
-
 - **STscript and slash commands:** Chat input accepts slash commands such as /ask, /inject, /trimstart, /regex-preset and now /custom-css, /additional-parameters and /openrouter-providers. Commands chain into macros, quick replies and QR buttons, which turns routine prompt work into a one-line trigger.
-
 - **Extensions:** Built-in and third-party extensions add vector storage with document retrieval, image generation through custom OpenAI-compatible and MiniMax endpoints, TTS through Fish Audio, VoxSherpa and ElevenLabs v4, translation, summarization, regex rewriting and sprite packs.
-
 - **Multi-user and remote access:** User accounts with an admin allow several people to use one install with separate chats and settings. Logging out now ends sessions on all devices, and the 1.20 private address filter closes the path from an open instance to internal services unless you whitelist a range.
 
-## How it works
+## What's new in 1.20.1
+
+- **Character cards**
+- **World Info lorebooks**
+- **Prompt control**
+- **Model backends**
+
+## How to install
 
 1. Install Node.js 20 or newer, then clone the release branch into a folder of your own such as C:\MySpecialFolder: git clone https://github.com/SillyTavern/SillyTavern -b release
 2. Open the folder and double-click Start.bat. The first run installs the npm dependencies, builds the web assets and starts the server; a browser tab opens on the interface.
@@ -141,6 +144,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: sillytavern 2026 · sillytavern 2026 free download · sillytavern 2026 full version · sillytavern 2026 offline installer · sillytavern 2026 windows 11 · sillytavern 2026 windows 10 · sillytavern 2026 setup · sillytavern 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
