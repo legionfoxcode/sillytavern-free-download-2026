@@ -33,7 +33,6 @@ On Windows the documented route is git clone of the release branch plus Start.ba
 
 ## Features
 
-
 - **Character cards:** Characters live as cards holding a name, description, personality, scenario, first message and example dialogues, with an avatar attached. Cards import from PNG or JSON, the editor splits fields into tabs, and a character list with tags, folders and favorite slots keeps a large collection navigable.
 - **World Info lorebooks:** Lorebook entries fire on keywords and inject text into the prompt at a chosen position and depth. You set scan depth, recursion behaviour, group scoring and now, since 1.20, filters that match one of, require or exclude specific characters, tags and personas.
 - **Prompt control:** The Advanced Formatting panel exposes the context template, instruct template, story string, system prompt, stop sequences and token padding. Presets switch per character or per chat, and everything is visible in one editor instead of hidden behind defaults.
@@ -144,9 +143,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_sillytavern-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: sillytavern 2026 · sillytavern 2026 free download · sillytavern 2026 full version · sillytavern 2026 offline installer · sillytavern 2026 windows 11 · sillytavern 2026 windows 10 · sillytavern 2026 setup · sillytavern 2026 x64*
 
 ## Credits
 
